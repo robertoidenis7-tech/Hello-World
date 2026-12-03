@@ -4,7 +4,7 @@ Hi, I'm Roberto Infante. This is my first repository on GitHub — a starting po
 
 ## About me
 
-I'm a business operator and analyst based in Austin, Texas, with 9+ years of experience building service businesses from the ground up and turning everyday operations into clear, measurable systems. I co-own Sponges Mobile Car Wash & Detailing, which I helped grow to $500K+ in annual revenue, serving 8,000+ customers with a team of 10+.
+I'm a business operator and analyst based in Austin, Texas, with 9+ years of experience building service businesses from the ground up and turning everyday operations into clear, measurable systems. I co-own Sponges Mobile Car Wash & Detailing, which I helped grow to $500K+ in annual revenue, serving 8,000+ customers with a team of 10+. Sponges runs on its own custom-built app and booking system — customers book directly with us, not through a third-party marketplace.
 
 ## What I do
 
@@ -16,7 +16,7 @@ I'm a business operator and analyst based in Austin, Texas, with 9+ years of exp
 
 This repo is just the hello-world starting point. The portfolio repos are coming next:
 
-- `sponges-operations-dashboard` — Excel dashboard with pivot tables and charts (sample data)
+- [`sponges-excel-dashboards`](https://github.com/robertoidenis7-tech/sponges-excel-dashboards) — Excel dashboards for revenue, expenses, KPIs, and customer satisfaction (sample data), with links to the Sponges website and review pages
 - `operations-playbooks` — process documentation and launch checklists from real operations
 - `kpi-reporting-templates` — Excel templates for tracking revenue, costs, and customer satisfaction
 
